@@ -1,0 +1,129 @@
+/* GLOBAL STYLES */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121223;
+    color: #f1f1f1;
+    min-height: 100vh;
+}
+
+/* HEADER AND NAVIGATION STYLES */
+header {
+    background-color: #1a1a2e;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+header .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ff69b4;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 10px 15px;
+    margin-left: 10px;
+    transition: color 0.3s ease-in-out;
+    text-transform: capitalize;
+}
+
+header nav a:hover {
+    color: #ff69b4;
+}
+
+header nav a.active {
+    color: #00bcd4; /* Cyan Active Link */
+    font-weight: bold;
+}
+
+/* HOME SECTION STYLES (para sa picture at text) */
+.home {
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: calc(100vh - 80px);
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.home-content h1 span {
+    color: #ff69b4;
+}
+
+.home-content .typing-text {
+    font-size: 1.8em;
+    color: #00bcd4;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.home-content p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.home-img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #ff69b4;
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+}
+
+.home-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 10%;
+    }
+
+    .home-content {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .home-img {
+        width: 250px;
+        height: 250px;
+    }
+}
+
+/* CONTACT SECTION (kung idadagdag mo sa huli) */
+.contact {
+    padding: 80px 10%;
+    text-align: center;
+}
+.contact h2 {
+    font-size: 3em;
+    margin-bottom: 50px;
+    color: #ff69b4;
+}

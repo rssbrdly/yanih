@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121223;
+    color: #f1f1f1;
+}
+
+header {
+    background-color: #1a1a2e;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+header .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ff69b4;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 10px 15px;
+    margin-left: 10px;
+    transition: color 0.3s ease-in-out;
+    text-transform: capitalize;
+}
+
+header nav a:hover {
+    color: #ff69b4;
+}
+
+header nav a.active {
+    color: #00bcd4;
+    font-weight: bold;
+}
+
+.gallery-section {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    color: #f1f1f1;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    background-color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease-in-out;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.caption {
+    padding: 15px 10px;
+    background-color: #2c2c54;
+    font-size: 1em;
+    color: #ccc;
+    text-align: center;
+}
